@@ -2,7 +2,7 @@
 
 Every ad, sponsorship and creator campaign behind any business, with an AI summary of what's working. Live at [adfinder.pandor.cc](https://adfinder.pandor.cc).
 
-Type a brand and Ad Finder pulls its Meta and Google ads, podcast sponsorships, creator posts, search trends, web traffic and reviews through [Firecrawl Alexandria](https://www.firecrawl.dev), then writes a summary, the hook patterns it runs and how its ads answer customer complaints. Visitors sign in with their own Firecrawl account and pay for their own searches; the featured brands on the home page are free to browse.
+Type a brand and Ad Finder pulls its Meta and Google ads, podcast sponsorships, creator posts, search trends, web traffic and reviews through [Firecrawl Alexandria](https://alexandria.firecrawl.dev), then writes a summary, the hook patterns it runs and how its ads answer customer complaints. Visitors sign in with their own Firecrawl account and pay for their own searches; the featured brands on the home page are free to browse.
 
 It's also an MCP server (`/mcp`) and has an `llms.txt`, so agents can use it. See `/docs` on the site.
 
